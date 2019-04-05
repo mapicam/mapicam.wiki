@@ -20,10 +20,12 @@ GPS logger, встановити в параметрах формат gpx 1.0, �
 
 GPX Track Editor, після редагування, переводить формат в gpx 1.1, однак зберігає атрибут speed в секції <extensions>,
 
-> <trkpt lat="48.609471" lon="22.277951">
->   <ele>151.00</ele>
->   <time>2019-03-25T14:32:42Z</time>
->   <sat>9</sat>
+***
+
+<trkpt lat="48.609471" lon="22.277951">
+   <ele>151.00</ele>
+   <time>2019-03-25T14:32:42Z</time>
+   <sat>9</sat>
 
   <extensions>
 
@@ -31,7 +33,11 @@ GPX Track Editor, після редагування, переводить фор
 
   </extensions>
 
-</trkpt>`
+</trkpt>
+
+***
+
+
 
 
 скрипт це розуміє
