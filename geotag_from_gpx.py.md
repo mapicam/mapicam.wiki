@@ -44,17 +44,17 @@ OSMTracker for Android пише трек в 1.1, але вказує швидк�
 
 `<trkpt lat="48.60864252" lon="22.27747626">`
 
-`  <ele>148.0</ele>`
+`    <ele>148.0</ele>`
 
-`  <time>2019-03-27T05:37:30Z</time>`
+`    <time>2019-03-27T05:37:30Z</time>`
 
-`  <hdop>2.75</hdop>`
+`    <hdop>2.75</hdop>`
 
-`  <extensions>`
+`    <extensions>`
 
-`    <speed>0.5</speed>`
+`        <speed>0.5</speed>`
 
-`  </extensions>`
+`    </extensions>`
 
 `</trkpt>`
 
