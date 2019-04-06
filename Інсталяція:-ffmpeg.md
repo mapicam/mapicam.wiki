@@ -32,11 +32,21 @@ https://www.ffmpeg.org/download.html#build-windows
 
 ![image](https://user-images.githubusercontent.com/1027826/55669788-1bfcf200-5884-11e9-93cc-8a42a70634c4.png)
 
-розпаковуємо в папку (в системі вже має бути встановлений архіватор. Наприклад WinRAR, можна скористатись лінком https://rarlab.com/download.htm для його завантаження).
+розпаковуємо в тимчасову папку (в системі вже має бути встановлений архіватор. Наприклад WinRAR, можна скористатись лінком https://rarlab.com/download.htm для його завантаження).
 
 ![image](https://user-images.githubusercontent.com/1027826/55669813-8e6dd200-5884-11e9-85cb-8fb7b3453701.png)
 
-розпакуй архів в тимчасову папку і скопіюй щоб розташування виглядало так "**c:\ffmpeg\bin\ffmpeg.exe**"
+![image](https://user-images.githubusercontent.com/1027826/55669921-bdd10e80-5885-11e9-8121-3189f3c32141.png)
+
+розпакуй архів в тимчасову папку, потім створи на диску С: папку **ffmpeg** 
+
+![image](https://user-images.githubusercontent.com/1027826/55669946-3637cf80-5886-11e9-88a2-8dfcbd4d5d3e.png)
+
+скопіюй вміст тимчасової папки
+
+![image](https://user-images.githubusercontent.com/1027826/55670007-5caa3a80-5887-11e9-979f-be5abfcf17c0.png)
+
+щоб розташування виглядало так "**c:\ffmpeg\bin\ffmpeg.exe**"
 
 (бажано щоб розташування файла було в конкретно цьому місці, бо скрипти які вже написані, посилаються саме на нього)
 
