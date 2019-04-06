@@ -57,16 +57,18 @@ https://www.ffmpeg.org/download.html#build-windows
 для цього натисни `Пуск >> Система Windows >> Командний рядок >> Більше >> У режимі Адміністратора`
 ![image](https://user-images.githubusercontent.com/1027826/55670192-1c988700-588a-11e9-9529-cd2a21f821e4.png)
 
-натисни на клавіатурі комбінацію клавіш <Windows>+<R>
+![image](https://user-images.githubusercontent.com/1027826/55670252-d55ec600-588a-11e9-8589-d6d09f68888b.png)
 
-в полі введи `cmd` і натисни <Enter>
+після чого відкриється вікно **cmd**
 
+![image](https://user-images.githubusercontent.com/1027826/55670291-4605e280-588b-11e9-9dc8-14ba5258aeff.png)
 
-* RUN "cmd" as Admin:
-* setx /M PATH "c:\ffmpeg\bin;%PATH%"
-* RUN this file (MapiCamRun.cmd)
-* for collect photo --> RUN camera *.LNK 
+де треба виконати команду
 
+`setx /M PATH "c:\ffmpeg\bin;%PATH%"`
 
+![image](https://user-images.githubusercontent.com/1027826/55670310-764d8100-588b-11e9-84f0-e65a315ff22d.png)
 
+після вдалого її виконання `SUCCESS: Specified value was saved` - вікно можна закрити
 
+ЦЕ ВСЕ! 
