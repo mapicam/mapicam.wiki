@@ -71,4 +71,4 @@ https://www.ffmpeg.org/download.html#build-windows
 
 після вдалого її виконання `SUCCESS: Specified value was saved` - вікно можна закрити
 
-ЦЕ ВСЕ! 
+**ЦЕ ВСЕ, ffmpeg заінстальовано!** 
