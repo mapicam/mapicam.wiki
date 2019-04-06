@@ -16,10 +16,25 @@ https://www.ffmpeg.org/download.html#build-windows
 
 тиснемо на **Windows Builds** переходимо на https://ffmpeg.zeranoe.com/builds/
 
-обираємо версію і завантажуємо.
+обираємо версію і завантажуємо...
 
 ![image](https://user-images.githubusercontent.com/1027826/55669674-e9062e80-5882-11e9-941c-82e19fd539c1.png)
 
+...в тимчасову папку
+
+![image](https://user-images.githubusercontent.com/1027826/55669720-70ec3880-5883-11e9-87e2-a848e15607b4.png)
+
+після завантаження....
+
+![image](https://user-images.githubusercontent.com/1027826/55669745-d0e2df00-5883-11e9-9401-6fdb6df20297.png)
+
+натискаємо на іконці завантажуваного файла ПКМ (ПравуКнопкуМишки), і обираємо перегляд файла в папці
+
+![image](https://user-images.githubusercontent.com/1027826/55669788-1bfcf200-5884-11e9-93cc-8a42a70634c4.png)
+
+розпаковуємо в папку (в системі вже має бути встановлений архіватор. Наприклад WinRAR, можна скористатись лінком https://rarlab.com/download.htm для його завантаження).
+
+![image](https://user-images.githubusercontent.com/1027826/55669813-8e6dd200-5884-11e9-85cb-8fb7b3453701.png)
 
 розпакуй архів в тимчасову папку і скопіюй щоб розташування виглядало так "**c:\ffmpeg\bin\ffmpeg.exe**"
 
