@@ -1,0 +1,1 @@
+скориставшитсь порадою з https://stackoverflow.com/questions/38554131/merge-all-gpx-files-within-a-folder-into-one-file-with-gpsbabel було зроблено наступний файл: **BlackVue-MergeGPX.cmd**
