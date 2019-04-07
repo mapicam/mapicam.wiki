@@ -17,11 +17,13 @@
 * BlackVue: конфігурація 
 * BlackVue: зйомка
 * перенос відео на компютер
-* ОПЦІОНАЛЬНО: створення списку усіх відео [**BlackVue-Record-ListFileMP4.cmd**]
-* ОПЦІОНАЛЬНО: склейка усіх відео в одне [**BlackVue-Record-Concat.cmd**]
-* генерація з відео .JPG (фотографій) 10fps [**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
-* генерація з відео .GPX (файлів координат) [**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
-* корекція часу .JPG (фотографій) [**MapiCamFixDateTimeBackVue.cmd**]
-* прошивка .JPG координатами
-* видалення зайвих та невалідних фото
-* заливка на сервер
+* ОПЦІОНАЛЬНО: створення списку усіх відео [1]-[**BlackVue-Record-ListFileMP4.cmd**]
+* ОПЦІОНАЛЬНО: склейка усіх відео в одне [2]-[**BlackVue-Record-Concat.cmd**]
+* генерація з відео .JPG (фотографій) 10fps [3a]-[**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
+* генерація з відео .GPX (файлів координат) [3b]-[**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
+* копіювання всіх .GPX в окрему папку [3c]-[**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
+* склейка всх .GPX (які в окремій папці) в один файл [4]-
+* корекція часу .JPG (фотографій) [5]-[**MapiCamFixDateTimeBackVue.cmd**]
+* прошивка .JPG координатами [6]-
+* видалення зайвих та невалідних фото [7]-
+* заливка на сервер [8]-
