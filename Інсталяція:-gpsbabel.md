@@ -35,8 +35,15 @@
 ![image](https://user-images.githubusercontent.com/1027826/55688886-b5143180-5986-11e9-9768-a2ab25a5b9c2.png)
 ![image](https://user-images.githubusercontent.com/1027826/55688901-d4ab5a00-5986-11e9-9aef-7f4bce8910d2.png)
 ![image](https://user-images.githubusercontent.com/1027826/55688909-f4428280-5986-11e9-8252-96b0c578601c.png)
+![image](https://user-images.githubusercontent.com/1027826/55688936-38ce1e00-5987-11e9-86a4-59501bda2b11.png)
 
+Виконуємо тестовий запуск.
 
+Впевнившись що він запустився - закриваємо.
+
+![image](https://user-images.githubusercontent.com/1027826/55688953-6adf8000-5987-11e9-8757-d7d29a777132.png)
+
+В подальшому будемо користуватись функціоналом **gpsbabel** з командного рядка.
 
 
 
