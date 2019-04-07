@@ -25,12 +25,19 @@
 далі - згідно до скріншотів
 
 ![image](https://user-images.githubusercontent.com/1027826/55688819-da547000-5985-11e9-8015-74d89dbc80d9.png)
-
 ![image](https://user-images.githubusercontent.com/1027826/55688837-1556a380-5986-11e9-939b-63250e9fdad6.png)
 
-стандартна папка - `C:\Program Files (x86)\GPSBabel`, вона ж `C:\Progra~2\GPSBabel`
+стандартна папка - `C:\Program Files (x86)\GPSBabel` 
+
+вона ж `C:\Progra~2\GPSBabel`
 
 ![image](https://user-images.githubusercontent.com/1027826/55688848-42a35180-5986-11e9-86a5-48e6f129c3dd.png)
+![image](https://user-images.githubusercontent.com/1027826/55688886-b5143180-5986-11e9-9768-a2ab25a5b9c2.png)
+![image](https://user-images.githubusercontent.com/1027826/55688901-d4ab5a00-5986-11e9-9aef-7f4bce8910d2.png)
+![image](https://user-images.githubusercontent.com/1027826/55688909-f4428280-5986-11e9-8252-96b0c578601c.png)
+
+
+
 
 
 
