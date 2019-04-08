@@ -23,7 +23,7 @@
 * генерація з відео .GPX (файлів координат) [3b]-[**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
 * копіювання всіх .GPX в окрему папку [3c]-[**MapiCamVideo2PhotoBlackVue-0.1.cmd**]
 * склейка всіх .GPX (які в окремій папці) в один файл [4]-[**BlackVue-MergeGPX.cmd**] (потрібен `gpsbabel`)
-* перенос всіх .JPG (фотографій) в окрему папку [5]-[**BBlackVue-MoveJPG.cmd**]
+* перенос всіх .JPG (фотографій) в окрему папку [5]-[**BlackVue-MoveJPG.cmd**]
 * корекція часу .JPG (фотографій) [6]-[**MapiCamFixDateTimeBackVue.cmd**]
 * прошивка .JPG координатами []-
 * видалення зайвих та невалідних фото []-
